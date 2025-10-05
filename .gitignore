@@ -1,0 +1,5 @@
+# Ignore big CSVs
+exoplanet_data.csv
+processed_data.csv
+.env
+node_modules

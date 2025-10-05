@@ -239,9 +239,3 @@ You are free to use, modify, and distribute with attribution.
 > ⭐ *“From starlight to data — discovering new worlds with code.”*
 
 ```
-
----
-
-Would you like me to make a **GitHub-optimized banner (1280×640 px)** version of your uploaded *AstroXplorers* image — keeping its style but ensuring perfect readability on both light and dark GitHub themes?  
-It’ll look much more polished when displayed at the top of your README.
-```

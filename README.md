@@ -1,8 +1,14 @@
 
-```markdown
-# 🌌 Exoplanet Classification System
+````markdown
+<p align="center">
+  <img src="https://github.com/HanzalaSheikh/AstroXplorers/blob/main/banner.jpg" alt="AstroXplorers Banner" width="100%">
+</p>
 
-A full-stack project designed to **classify exoplanets** using Machine Learning on the backend (FastAPI) and visualize insights on an interactive dashboard (React + Vite).
+<h1 align="center">🌌 Exoplanet Classification System</h1>
+
+<p align="center">
+  A full-stack project designed to <b>classify exoplanets</b> using Machine Learning on the backend (FastAPI) and visualize insights on an interactive dashboard (React + Vite).
+</p>
 
 ---
 
@@ -23,9 +29,6 @@ It allows users to input planetary data, run predictions, and visualize performa
 | **Backend** | FastAPI, Python 3.11+, Uvicorn |
 | **ML / Data** | Scikit-learn, Pandas, NumPy, Pickle |
 | **Dev Tools** | VS Code, Git, Node.js, Virtual Environment |
-
----
-
 
 ---
 
@@ -122,8 +125,8 @@ Fetches model performance statistics.
    * `orbital_period`
    * `radius`
    * `mass`
-2. Save it as **`exoplanet_model.pkl`**.
-3. Place it in the root of the backend folder (`EXOPLANET-BACKEND/`).
+2. Save it as **`exoplanet_model.pkl`**
+3. Place it in the root of the backend folder (`EXOPLANET-BACKEND/`)
 4. Run:
 
    ```bash
@@ -235,4 +238,10 @@ You are free to use, modify, and distribute with attribution.
 
 > ⭐ *“From starlight to data — discovering new worlds with code.”*
 
+```
+
+---
+
+Would you like me to make a **GitHub-optimized banner (1280×640 px)** version of your uploaded *AstroXplorers* image — keeping its style but ensuring perfect readability on both light and dark GitHub themes?  
+It’ll look much more polished when displayed at the top of your README.
 ```
